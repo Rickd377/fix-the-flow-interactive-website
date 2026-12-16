@@ -100,7 +100,7 @@ blockquote {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  background-color: var(--site-background-color);
+  background-color: var(--base-bleached-silk);
   padding-inline: .5rem;
   position: fixed;
   top: 0;
@@ -436,7 +436,7 @@ select {
 
     @media (min-width: 768px) {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       row-gap: 4rem;
       margin-bottom: 2rem;
     }
@@ -577,7 +577,7 @@ article.card {
 
 /* profile page */
 .edit-bar {
-  background-color: var(--site-background-color);
+  background-color: var(--base-bleached-silk);
   position: fixed;
   top: var(--page-nav-height);
   width: 100%;
