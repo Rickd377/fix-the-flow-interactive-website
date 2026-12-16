@@ -10,13 +10,17 @@ function syncSelected(selector) {
   }
 }
 
-[recFilter, savedFilter].forEach(selector => {
-  syncSelected(selector);
-  selector.addEventListener('change', () => {
-    console.log(selector.value);
+[recFilter, savedFilter].forEach(syncSelected);
 
-    cards.forEach(card =>{
-      card.classList.toggle("hidden", card.dataset.card !== selector.value);
-    });
+recFilter.addEventListener('change', () => {
+  const selected = recFilter.value;
+
+  syncSelected(recFilter);
+
+  cards.forEach(card => {
+    card.classList.toggle(
+      "hidden",
+      selected !== "all" && card.dataset.card !== selected
+    );
   });
 });
